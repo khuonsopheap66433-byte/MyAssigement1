@@ -1,0 +1,27 @@
+/* PRODUCTS */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+
+  margin: 0 60px;
+  background: #ebe8e3;
+}
+
+.product-card {
+  background: var(--cream);
+}
+
+.product-img {
+  height: 280px;
+  position: relative;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info h4 {
+  margin: 8px 0;
+  font-size: 14px;
+}

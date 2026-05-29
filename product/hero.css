@@ -1,0 +1,42 @@
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 460px;
+}
+
+.hero-text {
+  background: var(--blush);
+  padding: 60px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 68px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  max-width: 340px;
+  margin-bottom: 30px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.hero-image {
+  background: linear-gradient(
+    160deg,
+    #a8d5e2 0%,
+    #c9e4ec 40%,
+    #f0d9ce 100%
+  );
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
